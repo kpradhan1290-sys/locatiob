@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eco-Friendly Route Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌍 Eco-Friendly Route Planner</h1>
+
+<div class="controls">
+  <input type="text" id="start" placeholder="Start Location">
+  <input type="text" id="end" placeholder="Destination">
+  <button onclick="calculateRoute()">Find Eco Route</button>
+</div>
+
+<div id="map"></div>
+
+<div id="report">
+  <h2>🌱 Impact Report</h2>
+  <p id="impactText">Enter locations to see CO₂ savings.</p>
+</div>
+
+<script src="script.js"></script>
+<script
+  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAclLgQOT-ZjtX_l5s44XOZOiz7o4vGirc&libraries=places">
+</script>
+
+</body>
+</html>
